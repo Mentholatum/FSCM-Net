@@ -55,7 +55,7 @@ If you use this code for your research or project, please consider citing our pa
   author={},
   journal={}, 
   title={Frequency-Spatial Collaborative Matching for Cross-Domain One-Shot Medical Image Segmentation}, 
-  year={},
+  year={2026},
   volume={},
   number={},
   pages={},
