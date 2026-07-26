@@ -1,4 +1,4 @@
-# FSCM-Net
+# [J-BHI 2026] FSCM-Net
 The official pytorch implementation about ''Frequency-Spatial Collaborative Matching for Cross-Domain One-Shot Medical Image Segmentation''
 
 ## 💡 Overview of FSCM-Net 
@@ -51,15 +51,15 @@ Our code is built upon the work of [FAMNet](https://github.com/primebo1/FAMNet),
 ## 📝 Citation
 If you use this code for your research or project, please consider citing our paper. Thanks!🥂:
 ```bibtex
-@ARTICLE{,
-  author={},
-  journal={}, 
+@ARTICLE{jia2026fscmnet,
+  author={Jia, Chuang and Xue, Jian and Mao, Shun and Pei, Hongjuan and Dong, Kun and Lu, Ke},
+  journal={IEEE Journal of Biomedical and Health Informatics}, 
   title={Frequency-Spatial Collaborative Matching for Cross-Domain One-Shot Medical Image Segmentation}, 
   year={2026},
   volume={},
   number={},
   pages={},
-  doi={}
+  doi={10.1109/JBHI.2026.3717730}
 }
 ```
 
