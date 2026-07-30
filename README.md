@@ -1,5 +1,5 @@
 # [J-BHI 2026] FSCM-Net
-The official pytorch implementation about ''Frequency-Spatial Collaborative Matching for Cross-Domain One-Shot Medical Image Segmentation''
+The official pytorch implementation about [Frequency-Spatial Collaborative Matching for Cross-Domain One-Shot Medical Image Segmentation](https://ieeexplore.ieee.org/document/11626498)
 
 ## 💡 Overview of FSCM-Net 
 ![](./FSCMNet.png)
