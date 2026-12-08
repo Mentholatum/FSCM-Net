@@ -56,9 +56,9 @@ If you use this code for your research or project, please consider citing our pa
   journal={IEEE Journal of Biomedical and Health Informatics}, 
   title={Frequency-Spatial Collaborative Matching for Cross-Domain One-Shot Medical Image Segmentation}, 
   year={2026},
-  volume={Early Access},
+  volume={},
   number={},
-  pages={},
+  pages={1-13},
   doi={10.1109/JBHI.2026.3717730}
 }
 ```
